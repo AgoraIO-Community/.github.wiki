@@ -1,5 +1,3 @@
-# Agora UIKit Frameworks
-
 Agora UIKit is an open source framework that lets you integrate Agora RTC SDK into your app with as little effort as possible, while also using our suggested best practices.
 
 Here's an example of some of the default settings based on your platform of choice:
@@ -33,7 +31,7 @@ Here's an example of some of the default settings based on your platform of choi
 
 The UI layouts are configurable, and all feature requests and pull requests are welcome. Staying up-to-date with Agora's latest SDKs has never been easier, as Agora UIKit handles all the SDK updates for you.
 
-## Agora UIKit Frameworks
+# Agora UIKit Frameworks
 
 - [iOS + macOS](https://github.com/AgoraIO-Community/iOS-UIKit)
 - [Android](https://github.com/AgoraIO-Community/Android-UIKit)
@@ -41,6 +39,6 @@ The UI layouts are configurable, and all feature requests and pull requests are 
 - [Flutter](https://github.com/AgoraIO-Community/Flutter-UIKit)
 - [Web (React)](https://github.com/AgoraIO-Community/Web-React-UIKit)
 
-## Don't Want To Use Agora UIKit?
+# Don't Want To Use Agora UIKit?
 
 These UIKit frameworks can also be treated as a resource to see how you can build your own app from scratch using Agora RTC SDK.

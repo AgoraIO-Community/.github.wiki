@@ -33,11 +33,31 @@ The UI layouts are configurable, and all feature requests and pull requests are 
 
 # Agora UIKit Frameworks
 
-- [iOS + macOS](https://github.com/AgoraIO-Community/iOS-UIKit)
-- [Android](https://github.com/AgoraIO-Community/Android-UIKit)
-- [React Native](https://github.com/AgoraIO-Community/ReactNative-UIKit)
-- [Flutter](https://github.com/AgoraIO-Community/Flutter-UIKit)
-- [Web (React)](https://github.com/AgoraIO-Community/Web-React-UIKit)
+# Agora UIKits
+
+Agora UIKits are a great way to get your Agora integrated to your application as fast as possible, with all the required features.
+
+See resources below for using Agora UIKit in your applications.
+
+## Available UIKits
+
+| Platform | Repository | Guide |
+|----------|------------|-------|
+| Flutter | [Flutter-UIKit](https://github.com/AgoraIO-Community/Flutter-UIKit) | [Flutter UIKit Guide](https://www.agora.io/en/blog/creating-a-flutter-video-streaming-app-with-three-lines-of-code/) |
+| Android | [Android-UIKit](https://github.com/AgoraIO-Community/Android-UIKit) | [Android UIKit Guide](https://www.agora.io/en/blog/creating-an-android-video-streaming-application-with-three-lines-of-code/) |
+| iOS | [iOS-UIKit](https://github.com/AgoraIO-Community/iOS-UIKit) | [iOS UIKit Guide](https://www.agora.io/en/blog/how-to-create-ios-mac-os-video-streaming-app-3-lines-of-code/) |
+| ReactNative | [ReactNative-UIKit](https://github.com/AgoraIO-Community/ReactNative-UIKit) | [ReactNative UIKit Guide](https://www.agora.io/en/creating-a-react-native-video-chat-app-in-a-few-lines-of-code-using-agora-uikit/) |
+| Web (React) | [Web-React-UIKit](https://github.com/AgoraIO-Community/Web-React-UIKit) | [Web React UIKit Guide](https://www.agora.io/en/blog/adding-video-chat-or-live-streaming-to-your-website-in-5-lines-of-code-using-the-agora-web-uikit/) |
+
+## Marketplace Extension UIKit Guides
+- [Bose PinPoint (iOS)](https://www.agora.io/en/blog/create-a-voice-isolating-video-call-app-with-swiftui/)
+- [Bose PinPoint (Android)](https://www.agora.io/en/blog/extension-marketplace-how-to-remove-background-noise-android-app/)
+- [Voicemod Voice Changer (iOS)](https://www.agora.io/en/blog/create-a-voice-changing-video-call-app-with-swiftui/)
+- [Voicemod Voice Changer (Android)](https://www.agora.io/en/blog/how-to-add-voice-changing-feature-in-your-android-application-with-agora-and-voicemod/)
+- [DoreSegment Virtual Backgrounds (iOS)](https://www.agora.io/en/blog/create-a-swiftui-streaming-app-with-fun-virtual-backgrounds/)
+- [Synervoz Voice FX (iOS)](https://www.agora.io/en/blog/how-to-create-a-cutting-edge-voice-tuning-swiftui-video-call-app/)
+- [Banuba Face Filters (Android)](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-face-ar-to-your-android-application-using-agora-and-banuba/)
+- [Symbl.ai Transcriptions (Android)](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-conversation-intelligence-to-your-android-application-using-agora-and-symblai/)
 
 # Don't Want To Use Agora UIKit?
 

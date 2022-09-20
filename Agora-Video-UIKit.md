@@ -50,7 +50,7 @@ See resources below for using Agora UIKit in your applications.
 | ReactNative | [VideoUIKit-ReactNative](https://github.com/AgoraIO-Community/VideoUIKit-ReactNative) | [ReactNative UIKit Guide](https://www.agora.io/en/creating-a-react-native-video-chat-app-in-a-few-lines-of-code-using-agora-uikit/) |
 | Web (React) | [VideoUIKit-Web-React](https://github.com/AgoraIO-Community/VideoUIKit-Web-React) | [Web React UIKit Guide](https://www.agora.io/en/blog/adding-video-chat-or-live-streaming-to-your-website-in-5-lines-of-code-using-the-agora-web-uikit/) |
 
-## Marketplace Extension UIKit Guides
+## Marketplace Extension UI Kit Guides
 - [Bose PinPoint (iOS)](https://www.agora.io/en/blog/create-a-voice-isolating-video-call-app-with-swiftui/)
 - [Bose PinPoint (Android)](https://www.agora.io/en/blog/extension-marketplace-how-to-remove-background-noise-android-app/)
 - [Voicemod Voice Changer (iOS)](https://www.agora.io/en/blog/create-a-voice-changing-video-call-app-with-swiftui/)
@@ -60,7 +60,7 @@ See resources below for using Agora UIKit in your applications.
 - [Banuba Face Filters (Android)](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-face-ar-to-your-android-application-using-agora-and-banuba/)
 - [Symbl.ai Transcriptions (Android)](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-conversation-intelligence-to-your-android-application-using-agora-and-symblai/)
 
-# Don't Want To Use Agora UIKit?
+# Don't Want To Use Agora UI Kit?
 
 These Open Source UI Kit frameworks are also a great resource to see how you can build your own app from scratch using Agora RTC SDK.
 Check out the code to see how each part of it is executed.

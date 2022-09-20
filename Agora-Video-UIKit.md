@@ -1,4 +1,4 @@
-Agora UIKit is an open source framework that lets you integrate Agora RTC SDK into your app with as little effort as possible, while also using our suggested best practices.
+Agora Video UI Kit is an open source framework that lets you integrate Agora RTC SDK into your app with as little effort as possible, while also using our suggested best practices.
 
 Here's an example of some of the default settings based on your platform of choice:
 
@@ -31,23 +31,24 @@ Here's an example of some of the default settings based on your platform of choi
 
 The UI layouts are configurable, and all feature requests and pull requests are welcome. Staying up-to-date with Agora's latest SDKs has never been easier, as Agora UIKit handles all the SDK updates for you.
 
-# Agora UIKit Frameworks
+# Agora UI Kit Frameworks
 
-# Agora UIKits
+# Agora Video UI Kits
 
-Agora UIKits are a great way to get your Agora integrated to your application as fast as possible, with all the required features.
+Agora UI Kits are a great way to get your Agora integrated to your application as fast as possible, with all the required features.
 
 See resources below for using Agora UIKit in your applications.
 
-## Available UIKits
+## Available Video UI Kits
 
-| Platform | Repository | Guide |
+| Platform | Repository | Guide |
 |----------|------------|-------|
-| Flutter | [Flutter-UIKit](https://github.com/AgoraIO-Community/Flutter-UIKit) | [Flutter UIKit Guide](https://www.agora.io/en/blog/creating-a-flutter-video-streaming-app-with-three-lines-of-code/) |
-| Android | [Android-UIKit](https://github.com/AgoraIO-Community/Android-UIKit) | [Android UIKit Guide](https://www.agora.io/en/blog/creating-an-android-video-streaming-application-with-three-lines-of-code/) |
-| iOS | [iOS-UIKit](https://github.com/AgoraIO-Community/iOS-UIKit) | [iOS UIKit Guide](https://www.agora.io/en/blog/how-to-create-ios-mac-os-video-streaming-app-3-lines-of-code/) |
-| ReactNative | [ReactNative-UIKit](https://github.com/AgoraIO-Community/ReactNative-UIKit) | [ReactNative UIKit Guide](https://www.agora.io/en/creating-a-react-native-video-chat-app-in-a-few-lines-of-code-using-agora-uikit/) |
-| Web (React) | [Web-React-UIKit](https://github.com/AgoraIO-Community/Web-React-UIKit) | [Web React UIKit Guide](https://www.agora.io/en/blog/adding-video-chat-or-live-streaming-to-your-website-in-5-lines-of-code-using-the-agora-web-uikit/) |
+| Flutter | [VideoUIKit-Flutter](https://github.com/AgoraIO-Community/VideoUIKit-Flutter) | [Flutter UIKit Guide](https://www.agora.io/en/blog/creating-a-flutter-video-streaming-app-with-three-lines-of-code/) |
+| Android | [VideoUIKit-Android](https://github.com/AgoraIO-Community/VideoUIKit-Android) | [Android UIKit Guide](https://www.agora.io/en/blog/creating-an-android-video-streaming-application-with-three-lines-of-code/) |
+| iOS | [VideoUIKit-iOS](https://github.com/AgoraIO-Community/VideoUIKit-iOS) | [iOS/macOS UIKit Guide](https://www.agora.io/en/blog/how-to-create-ios-mac-os-video-streaming-app-3-lines-of-code/) |
+| macOS | [VideoUIKit-macOS](https://github.com/AgoraIO-Community/VideoUIKit-macOS) | [iOS/macOS UIKit Guide](https://www.agora.io/en/blog/how-to-create-ios-mac-os-video-streaming-app-3-lines-of-code/) |
+| ReactNative | [VideoUIKit-ReactNative](https://github.com/AgoraIO-Community/VideoUIKit-ReactNative) | [ReactNative UIKit Guide](https://www.agora.io/en/creating-a-react-native-video-chat-app-in-a-few-lines-of-code-using-agora-uikit/) |
+| Web (React) | [VideoUIKit-Web-React](https://github.com/AgoraIO-Community/VideoUIKit-Web-React) | [Web React UIKit Guide](https://www.agora.io/en/blog/adding-video-chat-or-live-streaming-to-your-website-in-5-lines-of-code-using-the-agora-web-uikit/) |
 
 ## Marketplace Extension UIKit Guides
 - [Bose PinPoint (iOS)](https://www.agora.io/en/blog/create-a-voice-isolating-video-call-app-with-swiftui/)
@@ -61,4 +62,5 @@ See resources below for using Agora UIKit in your applications.
 
 # Don't Want To Use Agora UIKit?
 
-These UIKit frameworks can also be treated as a resource to see how you can build your own app from scratch using Agora RTC SDK.
+These Open Source UI Kit frameworks are also a great resource to see how you can build your own app from scratch using Agora RTC SDK.
+Check out the code to see how each part of it is executed.

@@ -4,15 +4,14 @@ Welcome to the Agora Developer Relations Team Reference Apps wiki page! This rep
 
 The purpose of these reference apps is to provide developers with practical examples and best practices for building applications that utilize Agora's services effectively. Each reference app focuses on a specific use case or scenario and showcases the recommended implementation approach.
 
-## Available Platforms
+## Available Reference Apps
 
 Currently, the Agora Developer Relations Team has created reference apps for several platforms, including but not limited to:
 
-- Android
-- iOS
-- Web (JavaScript)
-- React Native
-- Flutter
+| Application Name | Platform |
+|:-:|:-:|
+| [Tutor](https://github.com/tadaspetra/tutor) | `flutter`
+| [Live Shopping](https://github.com/AgoraIO-Community/referenceapp-liveshopping-ios) | `iOS` |
 
 Please note that not every example has been built for each platform at this time. However, we encourage contributions and suggestions from the community to expand the availability of these reference apps to more platforms.
 

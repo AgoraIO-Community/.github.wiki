@@ -1,6 +1,6 @@
 ## Overview
 
-This wiki provides instructions on how to integrate [ActiveFence](https://www.anthropic.com/) with the [Agora Video SDK](https://docs.agora.io/en/) to enable video content moderation capabilities. 
+This wiki provides instructions on how to integrate [ActiveFence](https://www.activefence.com/video-content-moderation/) with the [Agora Video SDK](https://docs.agora.io/en/) to enable video content moderation capabilities. 
 
 ActiveFence uses AI to detect potential policy violations in live video streams, such as nudity, violence, weapons, etc. It can generate real-time flags when such content is detected, which can then be consumed by custom server to take appropriate actions, such as cutting the stream or banning the user.
 
